@@ -1,0 +1,63 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"UUID": "com.dotnvo.seelen-ui-controls",
+	"Name": "Controls for Seelen UI",
+	"Version": "1.0.0.1",
+	"Author": "dotnvo",
+	"Description": "Open Seelen UI widgets and run Seelen UI commands from your Stream Deck.",
+	"URL": "https://github.com/dotnvo/SeelenUI-stream-deck-plugin",
+	"SupportURL": "https://github.com/dotnvo/SeelenUI-stream-deck-plugin/issues",
+	"Category": "Controls for Seelen UI",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"Icon": "imgs/plugin/marketplace",
+	"CodePath": "bin/plugin.js",
+	"Actions": [
+		{
+			"Name": "Trigger Widget",
+			"UUID": "com.dotnvo.seelen-ui-controls.trigger-widget",
+			"Icon": "imgs/actions/trigger-widget/icon",
+			"Tooltip": "Opens or closes a Seelen UI widget, such as the system tray.",
+			"PropertyInspectorPath": "ui/trigger-widget.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/trigger-widget/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 10
+				}
+			]
+		},
+		{
+			"Name": "Run Command",
+			"UUID": "com.dotnvo.seelen-ui-controls.run-command",
+			"Icon": "imgs/actions/run-command/icon",
+			"Tooltip": "Runs a Seelen UI command, such as switching the wallpaper or desktop.",
+			"PropertyInspectorPath": "ui/run-command.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/run-command/key",
+					"TitleAlignment": "bottom",
+					"FontSize": 10
+				}
+			]
+		}
+	],
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.1"
+	},
+	"OS": [
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "24"
+	}
+}

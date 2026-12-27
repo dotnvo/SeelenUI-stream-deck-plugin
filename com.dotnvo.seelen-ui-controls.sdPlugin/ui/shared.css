@@ -1,0 +1,20 @@
+[hidden] {
+	display: none !important;
+}
+
+p {
+	color: #969696;
+	font-size: 9pt;
+	line-height: 1.4;
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+p.error,
+#failure {
+	color: #ff8a80;
+}
+
+a {
+	color: inherit;
+}

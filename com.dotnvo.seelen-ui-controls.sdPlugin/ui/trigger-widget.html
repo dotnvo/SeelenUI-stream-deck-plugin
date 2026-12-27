@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<title>Trigger Widget</title>
+		<meta charset="utf-8" />
+		<link rel="stylesheet" href="shared.css" />
+		<script src="sdpi-components.js"></script>
+		<script src="shared.js" defer></script>
+	</head>
+	<body>
+		<sdpi-item label="Widget">
+			<sdpi-select setting="widget" datasource="getWidgets" default="@seelen/system-tray" loading="Loading..."></sdpi-select>
+		</sdpi-item>
+		<sdpi-item label="slu.exe path">
+			<sdpi-textfield setting="sluPath" global placeholder="Detect automatically"></sdpi-textfield>
+		</sdpi-item>
+		<sdpi-item><p id="status" role="status"></p></sdpi-item>
+		<sdpi-item><p id="failure" role="alert" hidden></p></sdpi-item>
+	</body>
+</html>

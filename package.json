@@ -1,0 +1,36 @@
+{
+	"name": "seelenui-stream-deck-plugin",
+	"private": true,
+	"description": "Stream Deck plugin that controls Seelen UI through its command line interface.",
+	"type": "module",
+	"engines": {
+		"node": ">=24"
+	},
+	"scripts": {
+		"build": "rollup -c",
+		"watch": "rollup -c -w --watch.onEnd=\"streamdeck restart com.dotnvo.seelen-ui-controls\"",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run",
+		"validate": "streamdeck validate com.dotnvo.seelen-ui-controls.sdPlugin"
+	},
+	"devDependencies": {
+		"@elgato/cli": "^1.10.8",
+		"@elgato/utils": "^0.7.2",
+		"@resvg/resvg-js": "^2.6.2",
+		"@rollup/plugin-commonjs": "^29.0.2",
+		"@rollup/plugin-node-resolve": "^15.2.2",
+		"@rollup/plugin-terser": "^1.0.0",
+		"@rollup/plugin-typescript": "^12.1.0",
+		"@tsconfig/node24": "^24.0.6",
+		"@types/node": "~24.1.0",
+		"@types/ws": "^8.18.2",
+		"rollup": "^4.0.2",
+		"tslib": "^2.6.2",
+		"typescript": "^5.2.2",
+		"vitest": "^5.1.2",
+		"ws": "^8.23.4"
+	},
+	"dependencies": {
+		"@elgato/streamdeck": "^3.0.9"
+	}
+}
