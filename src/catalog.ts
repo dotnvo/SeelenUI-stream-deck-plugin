@@ -49,6 +49,9 @@ export const COMMANDS: CatalogItem[] = [
 	{ icon: "desktop-right", label: "Switch Desktop Right", title: "Desktop\nRight", value: "vd switch-to right" },
 	{ icon: "desktop-up", label: "Switch Desktop Up", title: "Desktop\nUp", value: "vd switch-to up" },
 	{ icon: "desktop-down", label: "Switch Desktop Down", title: "Desktop\nDown", value: "vd switch-to down" },
+	{ icon: "desktop-new", label: "New Desktop", title: "New\nDesktop", value: "vd create-new-workspace" },
+	{ icon: "desktop-new-row", label: "New Desktop Row", title: "New\nDesktop Row", value: "vd create-new-workspace-row" },
+	{ icon: "desktop-close", label: "Close Desktop", title: "Close\nDesktop", value: "vd destroy-current-workspace" },
 	{ icon: "restart", label: "Restart Seelen UI", title: "Restart\nSeelen UI", value: "restart" },
 ];
 
