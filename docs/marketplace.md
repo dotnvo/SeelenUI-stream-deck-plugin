@@ -14,7 +14,7 @@ Controls for Seelen UI
 
 ## Description
 
-Control Seelen UI, the desktop environment for Windows, from your Stream Deck. Open the system tray, calendar, quick settings, media controls and other Seelen UI widgets with a key, switch virtual desktops, change the wallpaper, or toggle the tiling window manager.
+Control Seelen UI, the desktop environment for Windows, from your Stream Deck. Open the system tray, calendar, quick settings, media controls and other Seelen UI widgets with a key, create and switch virtual desktops, change the wallpaper, or toggle the tiling window manager.
 
 - Trigger Widget: open or close any of 13 built-in widgets.
 - Run Command: use a ready-made command, or enter your own arguments for the Seelen UI command line.

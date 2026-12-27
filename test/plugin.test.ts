@@ -87,6 +87,12 @@ describe("plugin", () => {
 });
 
 describe("catalog", () => {
+	it("can create and close the desktops it switches between", () => {
+		expect(COMMANDS.map((item) => item.value)).toEqual(
+			expect.arrayContaining(["vd create-new-workspace", "vd create-new-workspace-row", "vd destroy-current-workspace"]),
+		);
+	});
+
 	it("has a different icon file for every item", () => {
 		const icons = [...WIDGETS, ...COMMANDS].map((item) => item.icon);
 		expect(new Set(icons).size).toBe(icons.length);

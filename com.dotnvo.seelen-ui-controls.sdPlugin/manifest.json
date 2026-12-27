@@ -2,7 +2,7 @@
 	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
 	"UUID": "com.dotnvo.seelen-ui-controls",
 	"Name": "Controls for Seelen UI",
-	"Version": "1.0.0.1",
+	"Version": "1.0.0.2",
 	"Author": "dotnvo",
 	"Description": "Open Seelen UI widgets and run Seelen UI commands from your Stream Deck.",
 	"URL": "https://github.com/dotnvo/SeelenUI-stream-deck-plugin",

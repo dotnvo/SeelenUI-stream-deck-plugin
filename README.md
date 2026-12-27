@@ -7,7 +7,9 @@ This is an unofficial plugin; it is not affiliated with Seelen or Elgato.
 ## Actions
 
 - **Trigger Widget** opens a Seelen UI widget, such as the system tray, calendar or quick settings. Most widgets close when you press the key again. Popups open at the mouse pointer.
-- **Run Command** toggles the window manager or a floating window, changes the wallpaper, switches virtual desktop, or restarts Seelen UI. Choose **Custom** to enter any other `slu.exe` arguments, for example `vd switch-to 2`.
+- **Run Command** toggles the window manager or a floating window, changes the wallpaper, creates, closes and switches virtual desktops, or restarts Seelen UI. Choose **Custom** to enter any other `slu.exe` arguments, for example `vd switch-to 2`.
+
+Seelen UI arranges virtual desktops in rows and columns, separately for each monitor, and the desktop commands act on the monitor under the mouse pointer. **New Desktop** adds a column and **New Desktop Row** adds a row; the switch commands do nothing when there is no desktop in that direction. **Close Desktop** closes the whole column, or the row when there is only one column, and moves its windows to the next one.
 
 Each key shows the icon and name of what you choose; you can replace both in the Stream Deck app.
 
